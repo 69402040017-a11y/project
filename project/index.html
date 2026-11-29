@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="เว็บต้นแบบจองตั๋วภาพยนตร์ Major Cineplex สาขา TMK กาญจนบุรี ตรวจสอบภาพยนตร์ รอบฉาย ราคา และเลือกที่นั่ง">
+  <title>Major Cineplex | TMK กาญจนบุรี</title>
+  <style>
+    body { font-family: system-ui, Tahoma, sans-serif; margin: 0 auto; max-width: 850px; padding: 1rem; line-height: 1.5; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    a { color: #164b79; }
+    nav a, .action, footer a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; box-sizing: border-box; }
+    .action { background: #222; color: #fff; border-radius: 8px; text-decoration: none; }
+    article { border: 1px solid #bbb; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+    img { max-width: 100%; height: auto; }
+    aside { padding: 1rem; background: #f2f2f2; }
+  </style>
+</head>
+<body>
+  <!-- ส่วนหัวและเมนูหลัก -->
+  <header>
+    <h1>Major Cineplex สาขา TMK จังหวัดกาญจนบุรี</h1>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html" aria-current="page">หน้าแรก</a></li>
+        <li><a href="#movies">ภาพยนตร์</a></li>
+        <li><a href="order.html">จองตั๋ว</a></li>
+        <li><a href="#contact">ติดต่อเรา</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- เนื้อหาหลัก -->
+  <main>
+    <section aria-labelledby="hero-title">
+      <h2 id="hero-title">จองตั๋วภาพยนตร์ออนไลน์</h2>
+      <p>ค้นหาภาพยนตร์ที่กำลังฉาย ตรวจสอบรอบฉายและราคาตั๋ว พร้อมเลือกที่นั่งล่วงหน้าผ่านโทรศัพท์มือถือ</p>
+      <p><strong>เว็บไซต์ต้นแบบเพื่อการศึกษา:</strong> ข้อมูลภาพยนตร์ ราคา และรอบฉายเป็นข้อมูลตัวอย่าง ไม่ใช่บริการจองจริง</p>
+      <a class="action" href="#movies">ดูภาพยนตร์ทั้งหมด</a>
+    </section>
+
+    <section id="movies" aria-labelledby="movies-title">
+      <h2 id="movies-title">ภาพยนตร์ที่กำลังฉาย (ตัวอย่าง)</h2>
+
+      <article>
+        <img src="images/m1-1.png" alt="ภาพโปสเตอร์ตัวอย่าง คืนดาวที่กาญจน์" width="300" height="450">
+        <h3>คืนดาวที่กาญจน์</h3>
+        <p>ดราม่า / โรแมนติก | 120 นาที | น13+</p>
+        <p>เรื่องราวความทรงจำและความรักที่กาญจนบุรี</p>
+        <p>ราคาตั๋วเริ่มต้น <data value="300">300 บาท</data></p>
+        <p>รอบฉายตัวอย่าง <time datetime="15:00">15:00</time>, <time datetime="18:30">18:30</time> และ <time datetime="21:00">21:00</time> น.</p>
+        <a class="action" href="order.html?movie=1">จองตั๋ว คืนดาวที่กาญจน์</a>
+      </article>
+
+      <article>
+        <img src="images/m1-2.png" alt="ภาพโปสเตอร์ตัวอย่าง ภารกิจข้ามเวลา" width="300" height="450">
+        <h3>ภารกิจข้ามเวลา</h3>
+        <p>แอ็กชัน / ไซไฟ | 128 นาที | น13+</p>
+        <p>ภาพยนตร์แนวการผจญภัยและการเดินทางข้ามเวลา</p>
+        <p>ราคาตั๋วเริ่มต้น <data value="300">300 บาท</data></p>
+        <a class="action" href="order.html?movie=2">จองตั๋ว ภารกิจข้ามเวลา</a>
+      </article>
+
+      <article>
+        <img src="images/m1-3.png" alt="ภาพโปสเตอร์ตัวอย่าง บ้านริมแม่น้ำ" width="300" height="450">
+        <h3>บ้านริมแม่น้ำ</h3>
+        <p>สยองขวัญ / ระทึกขวัญ | 105 นาที | น15+</p>
+        <p>เรื่องราวลึกลับชวนระทึกขวัญ ณ บ้านริมแม่น้ำ</p>
+        <p>ราคาตั๋วเริ่มต้น <data value="300">300 บาท</data></p>
+        <a class="action" href="order.html?movie=3">จองตั๋ว บ้านริมแม่น้ำ</a>
+      </article>
+    </section>
+
+    <aside aria-labelledby="promo-title">
+      <h2 id="promo-title">โปรโมชันตัวอย่าง</h2>
+      <p>สมาชิกได้รับส่วนลด <strong>20 บาท</strong> สำหรับภาพยนตร์ที่ร่วมรายการตามข้อมูลต้นแบบ</p>
+    </aside>
+  </main>
+
+  <!-- ส่วนท้ายและข้อมูลติดต่อจากโค้ดเดิม -->
+  <footer id="contact">
+    <address>
+      MAJOR CINEPLEX TMK KANCHANABURI<br>
+      โทร <a href="tel:0657302756">065-730-2756</a><br>
+      <a href="https://maps.app.goo.gl/eiSGV2eWig5PgNiE7">ดูแผนที่โรงภาพยนตร์</a>
+    </address>
+    <p><small>&copy; 2569 โครงงานกลุ่มโรงหนังพักใจ (เว็บไซต์ต้นแบบเพื่อการศึกษา)</small></p>
+  </footer>
+</body>
+</html>

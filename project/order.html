@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="แบบฟอร์มต้นแบบจองตั๋วภาพยนตร์ เลือกภาพยนตร์ วันที่ รอบฉาย และที่นั่ง">
+  <title>จองตั๋วภาพยนตร์ | Major Cineplex TMK</title>
+  <style>
+    body { font-family: system-ui, Tahoma, sans-serif; max-width: 600px; margin: 0 auto; padding: 1rem; line-height: 1.5; }
+    label { display: block; margin-top: 1rem; font-weight: 600; }
+    input, select, button { font: inherit; width: 100%; box-sizing: border-box; padding: .6rem; margin-top: .25rem; min-height: 44px; }
+    button { margin-top: 1.5rem; min-height: 48px; background: #222; color: #fff; border: 0; border-radius: 8px; }
+    fieldset { margin-top: 1rem; border-radius: 8px; }
+    fieldset label { display: flex; gap: .5rem; align-items: center; font-weight: 400; min-height: 44px; }
+    fieldset input { width: auto; min-height: 0; margin: 0; }
+    a { color: #164b79; display: inline-flex; min-height: 44px; align-items: center; }
+    output { display: block; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>จองตั๋วภาพยนตร์</h1>
+    <nav aria-label="เมนูหลัก">
+      <a href="index.html">กลับหน้าแรก</a> |
+      <a href="index.html#movies">รายการภาพยนตร์</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="booking-title">
+      <h2 id="booking-title">กรอกข้อมูลการจอง</h2>
+      <p>แบบฟอร์มทดลองเพื่อการศึกษา กรุณาใช้ข้อมูลสมมติ ไม่มีการจองหรือชำระเงินจริง</p>
+
+      <form id="booking-form" action="#" method="post" aria-labelledby="booking-title">
+
+        <label for="fullname">ชื่อ-นามสกุล</label>
+        <input id="fullname" name="fullname" type="text" autocomplete="name" required>
+
+        <!-- มือถือจะแสดงแป้นพิมพ์สำหรับเบอร์โทรศัพท์ -->
+        <label for="phone">เบอร์โทรศัพท์</label>
+        <input id="phone" name="phone" type="tel"
+               autocomplete="tel"
+               pattern="0[0-9]{8,9}"
+               placeholder="0812345678"
+               title="ขึ้นต้นด้วย 0 และมีตัวเลขรวม 9–10 หลัก"
+               required>
+
+        <label for="email">อีเมล</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="movie">เลือกภาพยนตร์</label>
+        <select id="movie" name="movie" autocomplete="off" required>
+          <option value="">-- เลือกภาพยนตร์ --</option>
+          <option value="1">คืนดาวที่กาญจน์ (300 บาท)</option>
+          <option value="2">ภารกิจข้ามเวลา (300 บาท)</option>
+          <option value="3">บ้านริมแม่น้ำ (300 บาท)</option>
+        </select>
+
+        <label for="show-date">วันที่เข้าชมภาพยนตร์</label>
+        <input id="show-date" name="show_date" type="date" autocomplete="off" required>
+
+        <label for="showtime">เลือกรอบฉาย (ตัวอย่าง)</label>
+        <select id="showtime" name="showtime" autocomplete="off" required>
+          <option value="">-- เลือกรอบฉาย --</option>
+          <option value="15:00">15:00 น.</option>
+          <option value="18:30">18:30 น.</option>
+          <option value="21:00">21:00 น.</option>
+        </select>
+
+        <label for="qty">จำนวนตั๋ว</label>
+        <input id="qty" name="qty" type="number"
+               inputmode="numeric" autocomplete="off"
+               min="1" max="8" value="1" required>
+
+        <label for="seats">ระบุที่นั่ง (ตัวอย่าง D4,D5)</label>
+        <input id="seats" name="seats" type="text"
+               autocomplete="off"
+               placeholder="D4,D5"
+               pattern="[A-H][1-8](, *[A-H][1-8])*"
+               title="ระบุแถว A ถึง H และเลข 1 ถึง 8 คั่นด้วยจุลภาคหากเลือกหลายที่นั่ง"
+               required>
+
+        <p>ตัวอย่างผังที่นั่ง: แถว A–H หมายเลข 1–8 ยังไม่เชื่อมต่อสถานะที่นั่งว่างจริง</p>
+
+        <!-- แก้ไขโดยนำ autocomplete ออกจาก radio -->
+        <fieldset>
+          <legend>วิธีชำระเงิน (จำลอง)</legend>
+
+          <label for="payment-qr">
+            <input id="payment-qr" type="radio" name="payment" value="qr" checked>
+            QR พร้อมเพย์
+          </label>
+
+          <label for="payment-card">
+            <input id="payment-card" type="radio" name="payment" value="card">
+            บัตรเครดิต / เดบิต
+          </label>
+
+          <label for="payment-wallet">
+            <input id="payment-wallet" type="radio" name="payment" value="wallet">
+            Wallet
+          </label>
+        </fieldset>
+
+        <button type="submit">ยืนยันการจองตั๋ว (ทดลอง)</button>
+        <output id="booking-result" aria-live="polite"></output>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><small>โครงงานกลุ่มโรงหนังพักใจ | เว็บไซต์ต้นแบบเพื่อการศึกษา</small></p>
+  </footer>
+
+  <!-- JavaScript เล็กน้อยเพื่อแสดงผลจำลอง โดยไม่ส่งข้อมูลส่วนบุคคลไปยังเซิร์ฟเวอร์ -->
+  <script>
+    const movie = document.getElementById('movie');
+    const selectedMovie = new URLSearchParams(location.search).get('movie');
+
+    if (['1', '2', '3'].includes(selectedMovie)) {
+      movie.value = selectedMovie;
+    }
+
+    const form = document.getElementById('booking-form');
+    const seats = document.getElementById('seats');
+    const qty = document.getElementById('qty');
+    const result = document.getElementById('booking-result');
+
+    function checkSeats() {
+      const values = seats.value.split(',').map(s => s.trim());
+
+      seats.setCustomValidity(
+        seats.value &&
+        (values.length !== Number(qty.value) ||
+        new Set(values).size !== values.length)
+        ? 'จำนวนที่นั่งต้องตรงกับจำนวนตั๋วและไม่ซ้ำกัน'
+        : ''
+      );
+    }
+
+    seats.addEventListener('input', checkSeats);
+    qty.addEventListener('input', checkSeats);
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      checkSeats();
+
+      if (!form.reportValidity()) return;
+
+      result.textContent =
+        'ตรวจสอบแบบฟอร์มสำเร็จ (จำลอง): ' +
+        movie.options[movie.selectedIndex].text +
+        ' | วันที่ ' + form.elements.show_date.value +
+        ' | รอบ ' + form.elements.showtime.value +
+        ' | ที่นั่ง ' + seats.value +
+        ' | รวม ' + (Number(qty.value) * 300).toLocaleString('th-TH') +
+        ' บาท — ไม่มีการจองหรือชำระเงินจริง';
+    });
+  </script>
+</body>
+</html>
