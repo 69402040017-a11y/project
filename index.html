@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Major Cineplex TMK กาญจนบุรี</title>
+
+    <meta name="description"
+          content="เว็บไซต์ต้นแบบระบบจองตั๋วภาพยนตร์ Major Cineplex สาขา TMK จังหวัดกาญจนบุรี">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <div class="container header-layout">
+            <h1>MAJOR CINEPLEX TMK</h1>
+
+            <nav aria-label="เมนูหลัก">
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">หน้าแรก</a>
+                    </li>
+                    <li><a href="#movies">ภาพยนตร์</a></li>
+                    <li><a href="order.html">จองตั๋ว</a></li>
+                    <li><a href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ส่วน Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+
+            <div class="hero-copy">
+
+                <h2 id="hero-title">เปิดประสบการณ์ภาพยนตร์</h2>
+
+                <p>Major Cineplex สาขา TMK จังหวัดกาญจนบุรี</p>
+
+                <p>เลือกภาพยนตร์ รอบฉาย และที่นั่งผ่านระบบออนไลน์</p>
+
+                <a class="action" href="#movies">
+                    ดูรายการภาพยนตร์
+                </a>
+
+                <p>เว็บไซต์ต้นแบบเพื่อการศึกษา ไม่มีการจองหรือชำระเงินจริง</p>
+
+            </div>
+
+            <!-- โหลดภาพหลักเป็นลำดับแรกเพื่อปรับปรุง LCP -->
+            <div class="hero-visual">
+
+                <picture class="hero-pic">
+                    <source media="(min-width: 768px)" srcset="images/hero-wide.jpg" width="1600" height="600">
+                    <img src="images/hero-mobile.jpg" alt="ภาพประกอบโรงภาพยนตร์" width="800" height="800" fetchpriority="high">
+                </picture>
+
+            </div>
+
+        </section>
+
+        <!-- รายการภาพยนตร์ -->
+        <section id="movies" aria-labelledby="movies-title">
+
+            <h2 id="movies-title" class="section-title">รายการภาพยนตร์</h2>
+
+            <div class="movie-list">
+
+                <!-- ภาพยนตร์เรื่องที่ 1 -->
+                <article class="movie-card">
+
+                    <img src="images/movie-1-400.jpg"
+                         srcset="images/movie-1-400.jpg 400w, images/movie-1-800.jpg 800w"
+                         sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)"
+                         alt="โปสเตอร์ภาพยนตร์ คุณยายวรนาฏ"
+                         width="400"
+                         height="300"
+                         decoding="async">
+
+                    <h3>คุณยายวรนาฏ</h3>
+
+                    <p class="price">ราคาทดลอง 300 บาท</p>
+
+                    <a class="action" href="order.html?movie=1">
+                        จองตั๋ว คุณยายวรนาฏ
+                    </a>
+
+                </article>
+
+                <!-- ภาพยนตร์เรื่องที่ 2 -->
+                <article class="movie-card">
+
+                    <img src="images/movie-2-400.jpg"
+                         srcset="images/movie-2-400.jpg 400w, images/movie-2-800.jpg 800w"
+                         sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)"
+                         alt="โปสเตอร์ภาพยนตร์ เดอะ ฮังเกอร์เกมส์"
+                         width="400"
+                         height="300"
+                         loading="lazy"
+                         decoding="async">
+
+                    <h3>เดอะ ฮังเกอร์เกมส์</h3>
+
+                    <p class="price">ราคาทดลอง 300 บาท</p>
+
+                    <a class="action" href="order.html?movie=2">
+                        จองตั๋ว เดอะ ฮังเกอร์เกมส์
+                    </a>
+
+                </article>
+
+                <!-- ภาพยนตร์เรื่องที่ 3 -->
+                <article class="movie-card">
+
+                    <img src="images/movie-3-400.jpg"
+                         srcset="images/movie-3-400.jpg 400w, images/movie-3-800.jpg 800w"
+                         sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)"
+                         alt="โปสเตอร์ภาพยนตร์ มหัศจรรย์เวทมนตร์อลเวง"
+                         width="400"
+                         height="300"
+                         loading="lazy"
+                         decoding="async">
+
+                    <h3>มหัศจรรย์เวทมนตร์อลเวง</h3>
+
+                    <p class="price">ราคาทดลอง 300 บาท</p>
+
+                    <a class="action" href="order.html?movie=3">
+                        จองตั๋ว มหัศจรรย์เวทมนตร์อลเวง
+                    </a>
+
+                </article>
+
+                <!-- ภาพยนตร์เรื่องที่ 4 -->
+                <article class="movie-card">
+
+                    <img src="images/movie-4-400.jpg"
+                         srcset="images/movie-4-400.jpg 400w, images/movie-4-800.jpg 800w"
+                         sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)"
+                         alt="โปสเตอร์ภาพยนตร์ ผ่าจ้าน"
+                         width="400"
+                         height="300"
+                         loading="lazy"
+                         decoding="async">
+
+                    <h3>ผ่าจ้าน</h3>
+
+                    <p class="price">ราคาทดลอง 300 บาท</p>
+
+                    <a class="action" href="order.html?movie=4">
+                        จองตั๋ว ผ่าจ้าน
+                    </a>
+
+                </article>
+
+                <!-- ภาพยนตร์เรื่องที่ 5 -->
+                <article class="movie-card">
+
+                    <img src="images/movie-5-400.jpg"
+                         srcset="images/movie-5-400.jpg 400w, images/movie-5-800.jpg 800w"
+                         sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)"
+                         alt="โปสเตอร์ภาพยนตร์ เรียน แลก ผี"
+                         width="400"
+                         height="300"
+                         loading="lazy"
+                         decoding="async">
+
+                    <h3>เรียน แลก ผี</h3>
+
+                    <p class="price">ราคาทดลอง 300 บาท</p>
+
+                    <a class="action" href="order.html?movie=5">
+                        จองตั๋ว เรียน แลก ผี
+                    </a>
+
+                </article>
+
+<article class="movie-card">
+                    <img src="images/movie-6-400.jpg" srcset="images/movie-6-400.jpg 400w, images/movie-6-800.jpg 800w" sizes="(min-width: 1152px) 13.5rem, (min-width: 976px) calc(20vw - 1.25rem), (min-width: 784px) calc(25vw - 1.5rem), (min-width: 600px) calc(33.333vw - 1rem), calc(50vw - 1.5rem)" width="400" height="300" alt="ภาพประกอบบริการจองตั๋วล่วงหน้า">
+                    <h3>จองตั๋วล่วงหน้า</h3><p class="price">ราคาทดลอง 300 บาท/ใบ</p>
+                    <a class="action" href="order.html">เริ่มจองตั๋ว</a>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- ราคาและโปรโมชัน -->
+        <section class="info-layout" aria-label="ข้อมูลโรงภาพยนตร์">
+            <article class="area-about"><h2 class="section-title">เกี่ยวกับโรงภาพยนตร์</h2><p>เว็บไซต์ต้นแบบ Major Cineplex TMK กาญจนบุรี ของกลุ่มโรงหนังพักใจ สำหรับค้นหารายการภาพยนตร์และทดลองจองตั๋วผ่านมือถือ</p><p>ไม่มีการจองหรือชำระเงินจริง</p></article>
+            <article class="area-promo"><h2>ราคาและโปรโมชัน</h2><p>ราคาทดลอง 300 บาทต่อใบ ตรวจสอบราคาและรอบฉายจริงจากเว็บไซต์ทางการ</p><a href="https://www.majorcineplex.com/">เว็บไซต์ Major Cineplex</a></article>
+            <article class="area-contact"><h2>ติดต่อ</h2><p>สาขา TMK จังหวัดกาญจนบุรี</p><a href="https://www.majorcineplex.com/">ข้อมูลติดต่อทางการ</a></article>
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer id="contact">
+
+        <div class="container footer-layout">
+
+            <address>
+                Major Cineplex TMK จังหวัดกาญจนบุรี
+            </address>
+
+            <p>กลุ่มโรงหนังพักใจ | เว็บไซต์ต้นแบบเพื่อการศึกษา</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+

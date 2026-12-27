@@ -1,0 +1,13 @@
+/* สีธุรกิจและขนาดสัมผัส: ไม่แก้ไฟล์ Bootstrap */
+:root { --brand:#8B1E2D; --brand-hover:#701724; --brand-dark:#58111b; }
+.bg-brand { background-color:var(--brand)!important; }
+.text-brand { color:var(--brand)!important; }
+.btn-brand { --bs-btn-color:#fff; --bs-btn-bg:var(--brand); --bs-btn-border-color:var(--brand); --bs-btn-hover-color:#fff; --bs-btn-hover-bg:var(--brand-hover); --bs-btn-hover-border-color:var(--brand-hover); --bs-btn-active-color:#fff; --bs-btn-active-bg:var(--brand-dark); --bs-btn-active-border-color:var(--brand-dark); --bs-btn-focus-shadow-rgb:139,30,45; }
+.btn-outline-brand { --bs-btn-color:var(--brand); --bs-btn-border-color:var(--brand); --bs-btn-hover-color:#fff; --bs-btn-hover-bg:var(--brand); --bs-btn-hover-border-color:var(--brand); --bs-btn-active-color:#fff; --bs-btn-active-bg:var(--brand-dark); --bs-btn-active-border-color:var(--brand-dark); --bs-btn-focus-shadow-rgb:139,30,45; }
+.navbar .nav-link, .btn, .navbar-toggler, .btn-close, footer a { min-height:2.75rem; display:inline-flex; align-items:center; justify-content:center; }
+.navbar .nav-link { justify-content:flex-start; color:#fff; }
+.navbar-toggler,.btn-close { min-width:2.75rem; }
+.form-control,.form-select { min-height:2.75rem; }
+.card-img-top { height:auto; aspect-ratio:4/3; object-fit:cover; }
+:focus-visible { outline:3px solid #ca6800!important; outline-offset:2px; }
+#products,#order,#home,#contact { scroll-margin-top:5rem; }

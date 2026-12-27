@@ -1,0 +1,364 @@
+/* 1. Mobile-first */
+:root {
+    --primary: #8B1E2D;
+    --brand: #8B1E2D;
+    --gap: 1rem;
+    --radius: 0.75rem;
+    --bg: #121212;
+    --surface: #242424;
+    --text: #F5F5F5;
+    --gold: #FFD166;
+    color-scheme: dark;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html { font-size: 100%; }
+
+body {
+    margin: 0;
+    font-family: system-ui, Tahoma, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    line-height: 1.5;
+}
+
+a {
+    color: var(--gold);
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+/* 2. Header และ Navigation */
+header {
+    background: var(--primary);
+    color: white;
+}
+
+.header-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-block: 1rem;
+}
+
+.header-layout h1 {
+    font-size: 1.4rem;
+    min-width: 0;
+}
+
+nav, nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    min-width: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* 3. ปุ่ม */
+.action, button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    max-width: 100%;
+    padding: 0.625rem 1rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: var(--primary);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.action:hover, button:hover {
+    text-decoration: underline;
+}
+
+/* 4. Hero */
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-block: 1.5rem;
+    padding: 1.25rem;
+    background: var(--surface);
+    border-radius: 0.75rem;
+}
+
+.hero h2 {
+    color: var(--gold);
+    font-size: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
+}
+
+.hero-copy, .hero-visual {
+    min-width: 0;
+}
+
+.hero-visual img {
+    width: 100%;
+}
+
+/* ---------- ใบงานหน่วยที่ 5: Grid ---------- */
+.section-title { font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); }
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--gap);
+    margin-block: 1.25rem;
+}
+
+.movie-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    min-width: 0;
+    padding: 0;
+    padding-bottom: 0.5rem;
+    background: var(--surface);
+    border: 1px solid #777777;
+    border-radius: 0.75rem;
+}
+
+.movie-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.movie-card h3 {
+    margin-inline: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.movie-card p {
+    margin: 0 0.5rem;
+}
+
+.movie-card .action {
+    margin-top: auto;
+    margin-inline: 0.5rem;
+}
+
+.price {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+/* 6. โปรโมชั่นและ Footer */
+.promo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-block: 1.5rem;
+    padding: 1.25rem;
+    background: var(--surface);
+    border-radius: 0.75rem;
+}
+
+.promo h2 {
+    color: var(--gold);
+}
+
+footer {
+    background: #181818;
+}
+
+.footer-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block: 1.5rem;
+}
+
+address {
+    font-style: normal;
+}
+
+/* 7. แบบฟอร์ม */
+.booking-main {
+    max-width: 45rem;
+    padding-block: 1.5rem;
+}
+
+form {
+    padding: 1.25rem;
+    background: var(--surface);
+    border-radius: 0.75rem;
+}
+
+form > label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+input:not([type="radio"]), select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 2.75rem;
+    padding: 0.625rem;
+    margin-top: 0.25rem;
+    border: 1px solid #999999;
+    border-radius: 0.5rem;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+}
+
+input::placeholder {
+    color: #C4C4C4;
+}
+
+fieldset {
+    min-inline-size: 0;
+    margin: 1rem 0;
+    padding: 0.75rem;
+    border: 1px solid #999999;
+    border-radius: 0.5rem;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+}
+
+fieldset input {
+    accent-color: var(--gold);
+}
+
+.price-box {
+    padding: 1rem;
+    margin-block: 1rem;
+    background: #181818;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+#total-price {
+    color: var(--gold);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+form button {
+    width: 100%;
+    min-height: 3rem;
+}
+
+#booking-result {
+    display: block;
+    margin-top: 1rem;
+    color: var(--gold);
+}
+
+/* 8. Tablet */
+@media (min-width: 640px) {
+    .header-layout {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .header-layout h1,
+    .header-layout nav {
+        flex: 1 1 0;
+    }
+
+    nav, nav ul {
+        justify-content: flex-end;
+    }
+
+    .footer-layout {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+}
+
+/* 9. Desktop */
+@media (min-width: 1024px) {
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 2rem;
+    }
+
+    .hero-copy,
+    .hero-visual {
+        flex: 1 1 0;
+    }
+
+    .promo {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+/* Responsive Images และข้อมูลธุรกิจ */
+.hero-pic { display: block; }
+.hero-pic img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); }
+.info-layout { display: grid; gap: var(--gap); grid-template-areas: "about" "promo" "contact"; margin-block: 1.5rem; }
+.area-about { grid-area: about; }
+.area-promo { grid-area: promo; }
+.area-contact { grid-area: contact; }
+.info-layout > article { min-width: 0; padding: 1.25rem; background: var(--surface); border-radius: var(--radius); }
+.info-layout h2 { color: var(--gold); }
+.info-layout a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+@media (min-width: 600px) {
+    .movie-list { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
+}
+@media (min-width: 768px) {
+    .hero-pic img { aspect-ratio: 8 / 3; }
+    .info-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "about promo" "about contact"; }
+}
